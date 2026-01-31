@@ -145,16 +145,13 @@ npx http-server -p 8000
 
 ## 📄 许可证
 
-本项目采用 MIT 许可证 - 详见 [LICENSE](LICENSE) 文件
+本项目采用 MIT 许可证
 
 ## 🎉 致谢
 
 - [MDUI](https://www.mdui.org/) - 轻量级 Material Design 组件库
 - [Material Icons](https://fonts.google.com/icons) - Google  Material 图标库
 
-## 📞 联系
-
-如果您有任何问题或建议，欢迎联系我们！
 
 ---
 
